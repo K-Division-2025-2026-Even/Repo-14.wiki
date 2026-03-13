@@ -50,7 +50,7 @@
         <td>2</td>
         <td>Raghavendra M</td>
         <td>01FE25BME110</td>
-        <td>749</td>
+        <td>1139</td>
     </tr>
     <tr>
         <td>3</td>

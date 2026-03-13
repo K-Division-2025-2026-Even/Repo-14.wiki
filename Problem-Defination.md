@@ -92,4 +92,8 @@ Design a machine that improves work efficiency and ensures operator safety. The 
 
 ---
 
-## Problem Definition Version
+## Problem Definition Version 1.3
+
+Design and develop a machine that improves work efficiency and ensures operator safety. The machine should be compact with a size of about 1.5 ft, capable of lifting up to 200 g, and operate at a speed of 20–30 RPM. It should run on a 220–240 V power supply, produce comparatively less noise, have an expected lifespan of 6 months to 1 year, and the total fabrication cost should be between ₹3500 and ₹5000.
+
+The machine should handle lightweight wooden and plastic boxes and automatically move materials using a motor-driven mechanism. It should operate using a simple switch or control button, use anti-friction bearings for smooth rotation, transmit power using a DC electric motor, and incorporate IR proximity sensors and limit switches for detection and control of operation.

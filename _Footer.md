@@ -56,7 +56,7 @@
         <td>3</td>
         <td>Chaitra K</td>
         <td>01FE25BME108</td>
-        <td>-</td>
+        <td>1137</td>
     </tr>
     <tr>
         <td>4</td>

@@ -98,5 +98,6 @@ For this project, the most suitable mechanisms are:
 
 - Belt Conveyor System  
 - Chain Drive Conveyor System  
+- Screw drive system 
 
 These mechanisms provide reliable material transport with simple mechanical design.

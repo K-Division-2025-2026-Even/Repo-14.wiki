@@ -9,7 +9,8 @@ This section presents the functional decomposition, morphological chart, and con
 The function tree shows the breakdown of the main system function into smaller subfunctions required for efficient operation.
 
 <p align="center">
-![WhatsApp Image 2026-03-17 at 6 58 14 PM](https://github.com/user-attachments/assets/1471f9bc-9553-45b6-abd4-c6a82b358520)
+<img width="414" height="210" alt="engg" src="https://github.com/user-attachments/assets/054c3861-5333-4acd-896b-b430e63b2444" />
+
 
 </p>
 

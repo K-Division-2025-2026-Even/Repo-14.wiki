@@ -1,7 +1,5 @@
-# 3. Problem Definition
 
 ## 3.1 Question and Answer
-# Problem Definition and Requirements
 
 | # | Questions | Answers | Objective | Function | Constraint |
 |---|---|---|---|---|---|

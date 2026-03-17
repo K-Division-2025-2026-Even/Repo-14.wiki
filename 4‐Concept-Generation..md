@@ -35,15 +35,13 @@ The morphological chart lists different possible means to achieve each subfuncti
 
 Different combinations of solutions from the morphological chart are used to generate multiple feasible design concepts.
 
-| Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4 | Concept 5 |
-|-------------|----------|----------|----------|----------|----------|
-| Enable load movement | Roller conveyor | Chain conveyor | Belt conveyor | Chain conveyor | Screw drive |
-| Provide powered motion to move load | Motorized drive | Motorized drive | Motorized drive | Counterweight system | Hydraulic system |
-| Ensure safety | Emergency stop switch | Mechanical guards | Emergency stop switch | Electromagnetic brake | Overload relay |
-| Maintain energy efficiency | Energy efficient motor | Gear reduction | Energy efficient motor | Soft starter | Gear reduction |
-| Provide structural stability and support | Strong frame structure | Strong frame structure | Strong frame structure | Modular design | Durable materials |
-| Prevent overload | Load sensor | Torque limiter | Torque limiter | Safety clutch | Overload relay |
-
----
+| Subfunctions                              | Concept 1        | Concept 2        | Concept 3        | Concept 4          | Concept 5        |
+|------------------------------------------|------------------|------------------|------------------|--------------------|------------------|
+| Enable load movement                     | Roller conveyor  | Belt conveyor    | Belt conveyor    | Belt conveyor      | Screw drive      |
+| Provide structural stability and support | Durable materials| Durable materials| Strong frame     | Modular design     | Durable materials|
+| Provide powered motion                   | Motorized drive  | Motorized drive  | Motorized switch | Anti-friction mounts| Motorized drive  |
+| Protect operator during motion           | Mechanical guards| Emergency stop   | Emergency stop   | Electromagnetic brake | Mechanical system|
+| Reduce energy consumption                | Energy efficient motor | Low friction bearing | Energy efficient motor | Low friction bearing | Gear reduction |
+| Prevent overload                         | Overload relay   | Load sensor      | Load sensor      | Overload relay     | Overload relay   |
 
 These generated concepts will be evaluated further to determine the most suitable design for the material handling system.

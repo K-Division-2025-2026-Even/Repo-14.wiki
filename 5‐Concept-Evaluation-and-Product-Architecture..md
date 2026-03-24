@@ -86,15 +86,13 @@
 
 ## 5.3 Product Architecture
 
-### Activity 5.4: Functional Clustering
+## 5.3 Product Architecture
 
-| Safety Cluster        | Control System Cluster | Loading Cluster            | Movement Cluster        |
-|----------------------|----------------------|----------------------------|--------------------------|
-| Mechanical guards    | Motor control system | Robotic hook / crane       | DC motor                 |
-| Emergency stop       | Start/Stop switch    | Gripper mechanism          | Gearbox                  |
-| Overload protection  | Sensors              | Loading tray/platform      | Conveyor (belt/roller)   |
-| Anti-vibration mounts| Control wiring       | Material placement         | Bearings & shafts        |
+<p align="center">
+ 
+<img width="459" height="256" alt="Function clusring" src="https://github.com/user-attachments/assets/0bd4e658-7ff9-4b22-baed-5dc1762268cd" />
 
+</p>
 ---
 
 ## Subsystem Identified

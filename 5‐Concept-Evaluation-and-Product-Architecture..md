@@ -1,136 +1,183 @@
-# 5. Concept Evaluation and Product Architecture
+<!DOCTYPE html>
+<html>
+<head>
+<title>Concept Evaluation</title>
 
----
+<style>
+body {
+    font-family: Arial;
+    background: #0f172a;
+    color: #e2e8f0;
+    padding: 20px;
+}
 
-## Pugh Chart – Concept Selection
+h1, h2 {
+    color: #38bdf8;
+}
 
-| Criteria               | Weights | Design 1 | Design 2 | Design 3 | Design 4 | Design 5 |
-|-----------------------|---------|----------|----------|----------|----------|----------|
-| Safety                | 9       | 0        | -        | +        | +        | -        |
-| Ease of use           | 7       | 0        | -        | +        | -        | -        |
-| Portability           | 5       | 0        | +        | +        | -        | -        |
-| Use of standard parts | 6       | 0        | +        | +        | +        | -        |
-| Cost                  | 8       | 0        | +        | -        | -        | -        |
-| **Score (+)**         |         | 0        | 13       | 27       | 15       | 0        |
-| **Score (-)**         |         | 0        | 22       | 8        | 20       | 52       |
-| **Total**             |         | 0        | -9       | 19       | -5       | -52      |
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
 
----
+th, td {
+    border: 1px solid #94a3b8;
+    padding: 10px;
+    text-align: center;
+}
 
-## 5.1 Justifications for Score Given
+th {
+    background: #1e293b;
+}
 
-| Design No. | Objective       | Score Allocated | Justification for the Score |
-|------------|----------------|-----------------|-----------------------------|
-| 1 | Safety | Datum | Datum design used for comparison |
-| 1 | Ease of use | Datum | Datum design used for comparison |
-| 1 | Portability | Datum | Datum design used for comparison |
-| 1 | Use of standard | Datum | Datum design used for comparison |
-| 1 | Cost | Datum | Datum design used for comparison |
-| 2 | Safety | 9 | Safer than design 1 because of better stability |
-| 2 | Ease of use | 7 | Easier to use than design 1 due to improved crushing mechanism |
-| 2 | Portability | 5 | Similar portability as design 1 |
-| 2 | Use of standard | 6 | Uses more standard components than design 1 |
-| 2 | Cost | 8 | Slightly higher cost compared to design 1 |
-| 3 | Safety | 9 | Safer than design 1 because machine area is more enclosed |
-| 3 | Ease of use | 7 | Requires less effort compared to design 1 |
-| 3 | Portability | 5 | Less portable due to larger structure |
-| 3 | Use of standard | 6 | Uses fewer standard parts compared to design 1 |
-| 3 | Cost | 8 | Higher cost compared to design 1 due to more materials |
-| 4 | Safety | 9 | Safer due to lever action keeping hands away |
-| 4 | Ease of use | 7 | Much easier to operate |
-| 4 | Portability | 5 | Slightly less portable |
-| 4 | Use of standard | 6 | Uses similar standard components |
-| 4 | Cost | 8 | Lower cost compared to design 1 |
-| 5 | Safety | 9 | Less safe due to complex mechanism |
-| 5 | Ease of use | 7 | Harder to operate compared to design 1 |
-| 5 | Portability | 5 | Less portable due to larger structure |
-| 5 | Use of standard | 6 | Uses fewer standard components compared to design 1 |
-| 5 | Cost | 8 | Higher cost compared to design 1 due to
+.section {
+    background: #1e293b;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+}
 
-## 5.2 Concept Generation (Your Concepts)
+img {
+    width: 250px;
+    margin: 10px;
+    border-radius: 10px;
+}
+</style>
 
-### Concept 1
-<p align="center">
-  <img src="YOUR_IMAGE_LINK_1" width="500"/>
-</p>
+</head>
 
-### Concept 2
-<p align="center">
-  <img src="YOUR_IMAGE_LINK_2" width="500"/>
-</p>
+<body>
 
-### Concept 3
-<p align="center">
-  <img src="YOUR_IMAGE_LINK_3" width="500"/>
-</p>
+<h1>5. Concept Evaluation and Product Architecture</h1>
 
-### Concept 4
-<p align="center">
-  <img src="YOUR_IMAGE_LINK_4" width="500"/>
-</p>
+<div class="section">
+<h2>Task 1: Assign Weights</h2>
+<table>
+<tr><th>Objective</th><th>Weight</th></tr>
+<tr><td>Safety</td><td>9</td></tr>
+<tr><td>Ease of Use</td><td>7</td></tr>
+<tr><td>Portability</td><td>5</td></tr>
+<tr><td>Use of Standard</td><td>6</td></tr>
+<tr><td>Cost</td><td>8</td></tr>
+</table>
+</div>
 
-### Concept 5
-<p align="center">
-  <img src="YOUR_IMAGE_LINK_5" width="500"/>
-</p>
+<div class="section">
+<h2>Task 2: Pugh Chart</h2>
+<table>
+<tr>
+<th>Criteria</th><th>Weight</th>
+<th>D1</th><th>D2</th><th>D3</th><th>D4</th><th>D5</th>
+</tr>
 
----
+<tr><td>Safety</td><td>9</td><td>0</td><td>-</td><td>+</td><td>+</td><td>-</td></tr>
+<tr><td>Ease of use</td><td>7</td><td>0</td><td>-</td><td>+</td><td>-</td><td>-</td></tr>
+<tr><td>Portability</td><td>5</td><td>0</td><td>+</td><td>+</td><td>-</td><td>-</td></tr>
+<tr><td>Use of standard</td><td>6</td><td>0</td><td>+</td><td>+</td><td>+</td><td>-</td></tr>
+<tr><td>Cost</td><td>8</td><td>0</td><td>+</td><td>-</td><td>-</td><td>-</td></tr>
 
-## 5.3 Product Architecture
+<tr><td>Score (+)</td><td></td><td>0</td><td>13</td><td>27</td><td>15</td><td>0</td></tr>
+<tr><td>Score (-)</td><td></td><td>0</td><td>22</td><td>8</td><td>20</td><td>52</td></tr>
+<tr><td><b>Total</b></td><td></td><td>0</td><td>-9</td><td>19</td><td>-5</td><td>-52</td></tr>
+</table>
+</div>
 
-### Activity 5.4: Functional Clustering
+<div class="section">
+<h2>5.1 Justification</h2>
+<table>
+<tr>
+<th>Design</th><th>Objective</th><th>Score</th><th>Justification</th>
+</tr>
 
-| Safety Cluster       | Control System Cluster | Stacking Cluster       | Movement Cluster        |
-|---------------------|----------------------|------------------------|--------------------------|
-| Chain guard         | Motor driven         | Tray holding platform  | DC motor                 |
-| Emergency stop      | PLC / Microcontroller| Star wheel             | Chain drive              |
-| Overload protection | Start/Stop buttons   | Alignment guides       | Sprockets                |
-| Anti-slip surface   | Sensors              | Item stopper / gate    | Conveyor chain           |
+<tr><td>1</td><td>All</td><td>Datum</td><td>Used as reference design</td></tr>
 
----
+<tr><td>2</td><td>Safety</td><td>9</td><td>Better stability</td></tr>
+<tr><td>2</td><td>Ease</td><td>7</td><td>Improved mechanism</td></tr>
 
-## Subsystem Identified
+<tr><td>3</td><td>Safety</td><td>9</td><td>More enclosed area</td></tr>
 
-### 1. Safety Subsystem
-**Purpose:** Protect the operator and machine  
+<tr><td>4</td><td>Ease</td><td>7</td><td>Lever makes operation easier</td></tr>
 
-**Components:**
-- Chain guard  
-- Emergency stop button  
-- Overload protection  
-- Anti-slip surface  
+<tr><td>5</td><td>Safety</td><td>9</td><td>Complex mechanism reduces safety</td></tr>
 
----
+</table>
+</div>
 
-### 2. Control System Subsystem
-**Purpose:** Control and coordinate operations  
+<div class="section">
+<h2>5.2 Concept Generation</h2>
 
-**Components:**
-- PLC / Microcontroller  
-- Start/Stop buttons  
-- Motor driver  
-- Sensors  
+<h3>Concept 1</h3>
+<img src="img1.jpg">
 
----
+<h3>Concept 2</h3>
+<img src="img2.jpg">
 
-### 3. Movement (Drive) Subsystem
-**Purpose:** Provide motion for transport  
+<h3>Concept 3</h3>
+<img src="img3.jpg">
 
-**Components:**
-- DC motor  
-- Chain drive  
-- Sprockets  
-- Conveyor chain  
+<h3>Concept 4</h3>
+<img src="img4.jpg">
 
----
+<h3>Concept 5</h3>
+<img src="img5.jpg">
 
-### 4. Stacking Subsystem
-**Purpose:** Arrange and position materials  
+</div>
 
-**Components:**
-- Tray holding platform  
-- Star wheel  
-- Alignment guides  
-- Item stopper / gate  
+<div class="section">
+<h2>5.3 Product Architecture</h2>
 
----
+<ul>
+<li><b>Safety:</b> Chain guard, Emergency stop, Overload protection</li>
+<li><b>Control System:</b> PLC, Sensors, Start/Stop</li>
+<li><b>Movement:</b> Motor, Chain drive, Sprockets</li>
+<li><b>Stacking:</b> Tray, Star wheel, Guides</li>
+</ul>
+
+</div>
+
+<div class="section">
+<h2>5.4 Functional Clustering</h2>
+
+<table>
+<tr>
+<th>Safety</th>
+<th>Control</th>
+<th>Stacking</th>
+<th>Movement</th>
+</tr>
+
+<tr>
+<td>Chain guard</td>
+<td>PLC</td>
+<td>Tray platform</td>
+<td>DC Motor</td>
+</tr>
+
+<tr>
+<td>Emergency stop</td>
+<td>Sensors</td>
+<td>Star wheel</td>
+<td>Chain drive</td>
+</tr>
+
+<tr>
+<td>Overload protection</td>
+<td>Buttons</td>
+<td>Alignment</td>
+<td>Sprockets</td>
+</tr>
+
+<tr>
+<td>Anti-slip</td>
+<td>Controller</td>
+<td>Stopper</td>
+<td>Conveyor</td>
+</tr>
+
+</table>
+
+</div>
+
+</body>
+</html>

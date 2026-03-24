@@ -52,7 +52,9 @@
 
 ### Concept 1
 <p align="center">
-  <img src="YOUR_IMAGE_LINK_1" width="500"/>
+  
+<img width="360" height="328" alt="Concept 1" src="https://github.com/user-attachments/assets/47edaf4a-ff16-447a-ad42-660e6d73d361" />
+
 </p>
 
 ### Concept 2

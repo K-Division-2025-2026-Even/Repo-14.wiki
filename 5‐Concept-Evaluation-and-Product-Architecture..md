@@ -19,37 +19,37 @@
 
 ## 5.1 Justifications for Score Given
 
-| Design | Objective       | Score | Justification |
-|--------|----------------|-------|--------------|
-| 1 | Safety | Datum | Reference design used for comparison |
-|   | Ease of use | Datum | Reference design used for comparison |
-|   | Portability | Datum | Reference design used for comparison |
-|   | Standard parts | Datum | Reference design used for comparison |
-|   | Cost | Datum | Reference design used for comparison |
+| Design No. | Objective | Score Allocated | Justification for the Score |
+|------------|----------|-----------------|-----------------------------|
+| 1 | safety | datum | datum design used for comparison |
+| 1 | ease of use | datum | datum design used for comparison |
+| 1 | portability | datum | datum design used for comparison |
+| 1 | use of standard | datum | datum design used for comparison |
+| 1 | cost | datum | datum design used for comparison |
 
-| 2 | Safety | 9 | Safer due to better stability |
-|   | Ease of use | 7 | Easier operation |
-|   | Portability | 5 | Similar portability |
-|   | Standard parts | 6 | Uses more standard components |
-|   | Cost | 8 | Slightly higher cost |
+| 2 | safety | 9 | safer than design 1 because of better stability and control system |
+| 2 | ease of use | 7 | easier to use than design 1 due to smoother conveyor mechanism |
+| 2 | portability | 5 | similar portability as design 1 |
+| 2 | use of standard | 6 | uses more standard components than design 1 |
+| 2 | cost | 8 | slightly higher cost compared to design 1 |
 
-| 3 | Safety | 9 | Enclosed design improves safety |
-|   | Ease of use | 7 | Requires less effort |
-|   | Portability | 5 | Less portable |
-|   | Standard parts | 6 | Uses fewer standard parts |
-|   | Cost | 8 | Higher cost |
+| 3 | safety | 9 | safer than design 1 because robotic hook reduces human involvement |
+| 3 | ease of use | 7 | requires less effort compared to design 1 due to automation |
+| 3 | portability | 5 | less portable than design 1 because of larger structure |
+| 3 | use of standard | 6 | uses fewer standard parts compared to design 1 |
+| 3 | cost | 8 | higher cost compared to design 1 due to robotic components |
 
-| 4 | Safety | 9 | Lever mechanism improves safety |
-|   | Ease of use | 7 | Easy to operate |
-|   | Portability | 5 | Slightly less portable |
-|   | Standard parts | 6 | Uses similar parts |
-|   | Cost | 8 | Lower cost |
+| 4 | safety | 9 | safer than design 1 due to braking system and controlled motion |
+| 4 | ease of use | 7 | much easier to operate due to smooth motion |
+| 4 | portability | 5 | slightly less portable |
+| 4 | use of standard | 6 | uses similar standard components |
+| 4 | cost | 8 | lower cost compared to design 1 |
 
-| 5 | Safety | 9 | Less safe due to complexity |
-|   | Ease of use | 7 | Harder to operate |
-|   | Portability | 5 | Less portable |
-|   | Standard parts | 6 | Fewer standard components |
-|   | Cost | 8 | Higher cost |
+| 5 | safety | 9 | less safe than design 1 because system is more complex |
+| 5 | ease of use | 7 | harder to operate than design 1 due to complex mechanism |
+| 5 | portability | 5 | less portable than design 1 because of larger structure |
+| 5 | use of standard | 6 | uses fewer standard components compared to design 1 |
+| 5 | cost | 8 | higher cost compared to design 1 due to additional parts |
 
 ---
 
@@ -86,12 +86,12 @@
 
 ### Activity 5.4: Functional Clustering
 
-| Safety Cluster       | Control System Cluster | Stacking Cluster       | Movement Cluster        |
-|---------------------|----------------------|------------------------|--------------------------|
-| Chain guard         | Motor driven         | Tray holding platform  | DC motor                 |
-| Emergency stop      | PLC / Microcontroller| Star wheel             | Chain drive              |
-| Overload protection | Start/Stop buttons   | Alignment guides       | Sprockets                |
-| Anti-slip surface   | Sensors              | Item stopper / gate    | Conveyor chain           |
+| Safety Cluster        | Control System Cluster | Loading Cluster            | Movement Cluster        |
+|----------------------|----------------------|----------------------------|--------------------------|
+| Mechanical guards    | Motor control system | Robotic hook / crane       | DC motor                 |
+| Emergency stop       | Start/Stop switch    | Gripper mechanism          | Gearbox                  |
+| Overload protection  | Sensors              | Loading tray/platform      | Conveyor (belt/roller)   |
+| Anti-vibration mounts| Control wiring       | Material placement         | Bearings & shafts        |
 
 ---
 
@@ -101,10 +101,10 @@
 **Purpose:** Protect the operator and machine  
 
 **Components:**
-- Chain guard  
+- Mechanical guards  
 - Emergency stop button  
 - Overload protection  
-- Anti-slip surface  
+- Anti-vibration mounts  
 
 ---
 
@@ -112,10 +112,10 @@
 **Purpose:** Control and coordinate operations  
 
 **Components:**
-- PLC / Microcontroller  
-- Start/Stop buttons  
 - Motor driver  
+- Start/Stop buttons  
 - Sensors  
+- Control wiring  
 
 ---
 
@@ -124,19 +124,18 @@
 
 **Components:**
 - DC motor  
-- Chain drive  
-- Sprockets  
-- Conveyor chain  
+- Gearbox  
+- Conveyor (belt/roller)  
+- Bearings  
 
 ---
 
-### 4. Stacking Subsystem
-**Purpose:** Arrange and position materials  
+### 4. Loading Subsystem
+**Purpose:** Load and handle materials  
 
 **Components:**
-- Tray holding platform  
-- Star wheel  
-- Alignment guides  
-- Item stopper / gate  
+- Robotic hook / crane  
+- Gripper  
+- Loading platform  
 
 ---

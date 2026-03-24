@@ -94,48 +94,64 @@
 
 </p>
 ---
-
 ## Subsystem Identified
 
-### 1. Safety Subsystem
-**Purpose:** Protect the operator and machine  
+### 1. Movement Unit
+**Purpose:** Provide motion to move materials  
 
 **Components:**
-- Mechanical guards  
-- Emergency stop button  
-- Overload protection  
-- Anti-vibration mounts  
+- Motor / driving mechanism  
+- Transmission system (belt/chain)  
+- Conveyor mechanism  
 
 ---
 
-### 2. Control System Subsystem
-**Purpose:** Control and coordinate operations  
+### 2. Support / Structure Unit
+**Purpose:** Provide stability and support to the system  
 
 **Components:**
-- Motor driver  
-- Start/Stop buttons  
+- Frame structure  
+- Support base  
+- Mounting elements  
+
+---
+
+### 3. Guiding Unit
+**Purpose:** Guide material along the required path  
+
+**Components:**
+- Rollers / wheels  
+- Guide rails  
+- Alignment supports  
+
+---
+
+### 4. Control Unit
+**Purpose:** Control and coordinate system operation  
+
+**Components:**
+- Controller (PLC / Microcontroller)  
+- Start/Stop switches  
 - Sensors  
-- Control wiring  
 
 ---
 
-### 3. Movement (Drive) Subsystem
-**Purpose:** Provide motion for transport  
+### 5. Safety Unit
+**Purpose:** Ensure safe operation of the system  
 
 **Components:**
-- DC motor  
-- Gearbox  
-- Conveyor (belt/roller)  
-- Bearings  
+- Guards  
+- Emergency stop  
+- Protective covers  
 
 ---
 
-### 4. Loading Subsystem
-**Purpose:** Load and handle materials  
+### 6. Loading / Automation Unit
+**Purpose:** Automatically load materials onto the system  
 
 **Components:**
 - Robotic hook / crane  
-- Gripper  
-- Loading platform  
+- Gripper mechanism  
+- Placement system  
 
 ---

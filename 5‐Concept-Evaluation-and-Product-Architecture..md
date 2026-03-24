@@ -59,22 +59,27 @@
 
 ### Concept 2
 <p align="center">
-  <img src="YOUR_IMAGE_LINK_2" width="500"/>
+<img width="176" height="159" alt="concept 2" src="https://github.com/user-attachments/assets/afb8b9ca-4669-4daf-b218-6939046bb2a0" />
+
 </p>
 
 ### Concept 3
 <p align="center">
-  <img src="YOUR_IMAGE_LINK_3" width="500"/>
+ 
+<img width="385" height="305" alt="Concept 3" src="https://github.com/user-attachments/assets/a711587c-aea5-418b-a86c-214cca0f74a6" />
+
 </p>
 
 ### Concept 4
 <p align="center">
-  <img src="YOUR_IMAGE_LINK_4" width="500"/>
+<img width="150" height="252" alt="concept 4" src="https://github.com/user-attachments/assets/fd8c81be-29af-4cab-a5d8-240ff1017004" />
+
 </p>
 
 ### Concept 5
 <p align="center">
-  <img src="YOUR_IMAGE_LINK_5" width="500"/>
+<img width="403" height="314" alt="Concept 5" src="https://github.com/user-attachments/assets/a12f1f3c-c3c7-4afc-9fd8-4b6f07356ad7" />
+
 </p>
 
 ---

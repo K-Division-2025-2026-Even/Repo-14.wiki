@@ -26,31 +26,26 @@
 | 1 | portability | datum | datum design used for comparison |
 | 1 | use of standard | datum | datum design used for comparison |
 | 1 | cost | datum | datum design used for comparison |
-
 | 2 | safety | 9 | safer than design 1 because of better stability and control system |
 | 2 | ease of use | 7 | easier to use than design 1 due to smoother conveyor mechanism |
 | 2 | portability | 5 | similar portability as design 1 |
 | 2 | use of standard | 6 | uses more standard components than design 1 |
 | 2 | cost | 8 | slightly higher cost compared to design 1 |
-
 | 3 | safety | 9 | safer than design 1 because robotic hook reduces human involvement |
 | 3 | ease of use | 7 | requires less effort compared to design 1 due to automation |
 | 3 | portability | 5 | less portable than design 1 because of larger structure |
 | 3 | use of standard | 6 | uses fewer standard parts compared to design 1 |
 | 3 | cost | 8 | higher cost compared to design 1 due to robotic components |
-
 | 4 | safety | 9 | safer than design 1 due to braking system and controlled motion |
 | 4 | ease of use | 7 | much easier to operate due to smooth motion |
 | 4 | portability | 5 | slightly less portable |
 | 4 | use of standard | 6 | uses similar standard components |
 | 4 | cost | 8 | lower cost compared to design 1 |
-
 | 5 | safety | 9 | less safe than design 1 because system is more complex |
 | 5 | ease of use | 7 | harder to operate than design 1 due to complex mechanism |
 | 5 | portability | 5 | less portable than design 1 because of larger structure |
 | 5 | use of standard | 6 | uses fewer standard components compared to design 1 |
 | 5 | cost | 8 | higher cost compared to design 1 due to additional parts |
-
 ---
 
 ## 5.2 Concept Generation (Your Concepts)

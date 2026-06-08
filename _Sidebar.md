@@ -4,7 +4,7 @@
 
 * [[1.Team information]]
 
-* [[2.Gathering-Pertinent-Information]]
+* [[2.Gathering-Pertinent-information]]
 
 * [[3.Problem Defination]]
 
